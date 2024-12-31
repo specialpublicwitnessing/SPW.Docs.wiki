@@ -22,7 +22,7 @@ Follow these steps to set up your environment:
 - Run the `setup-local.sh` script by executing the following command in the terminal:
 
 ```bash
-sh ./setup-local.sh
+./setup-local.sh
 ```
 
 ## Notes
