@@ -56,6 +56,8 @@ Ensure your notebook meets the following requirements before proceeding:
 
 ### 5. Git
 
+We assume you already have a GitHub account before proceeding with this step.
+
 1. Download Git from [Git Downloads](https://git-scm.com/downloads).
 2. Follow the installation wizard to install Git.
 3. Configure your Git user name and email:
