@@ -32,6 +32,29 @@ We assume you already have Git installed before proceeding with this step. If no
 ./setup-local.sh
 ```
 
+### 5. Install .NET Tools
+The following .NET tools are required for this setup. Install them using the `dotnet tool install -g` command:
+
+| Package ID                           | Version        | Commands                          |
+|--------------------------------------|----------------|-----------------------------------|
+| amazon.lambda.testtool-6.0          | 0.15.2         | dotnet-lambda-test-tool-6.0       |
+| amazon.lambda.testtool-8.0          | 0.16.0         | dotnet-lambda-test-tool-8.0       |
+| amazon.lambda.tools                 | 5.9.0          | dotnet-lambda                    |
+| coverlet.console                    | 6.0.3          | coverlet                         |
+| dotnet-reportgenerator-globaltool   | 5.4.3          | reportgenerator                  |
+| dotnet-trace                        | 8.0.510501     | dotnet-trace                     |
+
+Run the following commands to install each tool:
+
+```bash
+dotnet tool install -g amazon.lambda.testtool-6.0
+dotnet tool install -g amazon.lambda.testtool-8.0
+dotnet tool install -g amazon.lambda.tools
+dotnet tool install -g coverlet.console
+dotnet tool install -g dotnet-reportgenerator-globaltool
+dotnet tool install -g dotnet-trace
+```
+
 ### Notes
 
 - Ensure that you have the necessary permissions to execute scripts on your system.
