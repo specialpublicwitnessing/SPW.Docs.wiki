@@ -117,4 +117,4 @@ We assume you already have a GitHub account before proceeding with this step.
 
 ---
 
-[**Next: Environment-setup-guide**](wiki/Environment-setup-guide)
+[**Next: Environment-setup-guide**](/Environment-setup-guide)
