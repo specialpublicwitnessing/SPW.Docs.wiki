@@ -114,3 +114,7 @@ We assume you already have a GitHub account before proceeding with this step.
 - [DBeaver Documentation](https://dbeaver.io/docs/)
 - [Git Documentation](https://git-scm.com/doc)
 - [AWS CLI Documentation](https://docs.aws.amazon.com/cli/latest/userguide/)
+
+---
+
+[**Next: Environment-setup-guide**](./wiki/Environment-setup-guide)
