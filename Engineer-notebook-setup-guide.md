@@ -24,6 +24,7 @@ Ensure your notebook meets the following requirements before proceeding:
    - **Azure development** (optional but recommended)
 4. Follow the on-screen instructions to complete the installation.
 5. Open Visual Studio and sign in with your Microsoft account.
+6. Install the [CodeMaid](https://marketplace.visualstudio.com/items?itemName=SteveCadwallader.CodeMaid) extension for Visual Studio, this extension is used to format and clean up code.
 
 ### 2. Visual Studio Code (Latest Version)
 
