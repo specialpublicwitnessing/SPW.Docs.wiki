@@ -1,11 +1,15 @@
 Follow these steps to set up your environment:
 
-## 1. Install Git
+---
+
+### 1. Install Git
+
+We assume you already have Git installed before proceeding with this step. If not, follow:
 
 - Download and install Git from [Git&#39;s official website](https://git-scm.com/).
 - During installation, choose the default settings or customize them according to your preferences.
 
-## 2. Add Git to Windows PATH
+### 2. Add Git to Windows PATH
 
 - Navigate to the directory where Git is installed, typically `C:\Program Files\Git\bin`.
 - Add this path to the Windows PATH environment variable:
@@ -16,7 +20,7 @@ Follow these steps to set up your environment:
   5. Click **New** and enter the path: `C:\Program Files\Git\bin`.
   6. Click **OK** to save and close all windows.
 
-## 3. Run `setup-local.sh`
+### 3. Run `setup-local.sh`
 
 - Navigate to the `IntegrationTests` directory, which is included in all API projects.
 - Run the `setup-local.sh` script by executing the following command in the terminal:
@@ -25,7 +29,7 @@ Follow these steps to set up your environment:
 ./setup-local.sh
 ```
 
-## Notes
+### Notes
 
 - Ensure that you have the necessary permissions to execute scripts on your system.
 - If any dependencies are required by the script, the output will indicate them. Follow the instructions provided in the terminal to resolve any issues.
