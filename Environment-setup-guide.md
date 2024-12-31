@@ -36,3 +36,7 @@ We assume you already have Git installed before proceeding with this step. If no
 
 - Ensure that you have the necessary permissions to execute scripts on your system.
 - If any dependencies are required by the script, the output will indicate them. Follow the instructions provided in the terminal to resolve any issues.
+
+---
+
+[**Previous: Engineer notebook setup guide**](Engineer-notebook-setup-guide)
