@@ -1,6 +1,3 @@
-
-# Engineer notebook setup guide
-
 Welcome to the team! This guide will walk you through setting up your developer notebook with the necessary tools and configurations. Follow the steps below to get started.
 
 ---
@@ -114,7 +111,3 @@ Ensure your notebook meets the following requirements before proceeding:
 - [DBeaver Documentation](https://dbeaver.io/docs/)
 - [Git Documentation](https://git-scm.com/doc)
 - [AWS CLI Documentation](https://docs.aws.amazon.com/cli/latest/userguide/)
-
----
-
-Congratulations! Your developer notebook is now set up. If you encounter any issues or have questions, feel free to reach out to the team.
