@@ -1,15 +1,18 @@
 Follow these steps to set up your environment:
 
 ---
+### 1. Install Windows Terminal
+- Download Windows Terminal from the [Microsoft Store](https://www.microsoft.com/store/apps/9n0dx20hk701).
+- Follow the installation instructions provided by the Microsoft Store.
 
-### 1. Install Git
+### 2. Install Git
 
 We assume you already have Git installed before proceeding with this step. If not, follow:
 
 - Download and install Git from [Git&#39;s official website](https://git-scm.com/).
 - During installation, choose the default settings or customize them according to your preferences.
 
-### 2. Add Git to Windows PATH
+### 3. Add Git to Windows PATH
 
 - Navigate to the directory where Git is installed, typically `C:\Program Files\Git\bin`.
 - Add this path to the Windows PATH environment variable:
@@ -20,7 +23,7 @@ We assume you already have Git installed before proceeding with this step. If no
   5. Click **New** and enter the path: `C:\Program Files\Git\bin`.
   6. Click **OK** to save and close all windows.
 
-### 3. Run `setup-local.sh`
+### 4. Run `setup-local.sh`
 
 - Navigate to the `IntegrationTests` directory, which is included in all API projects.
 - Run the `setup-local.sh` script by executing the following command in the terminal:
